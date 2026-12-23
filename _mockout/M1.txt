@@ -1,0 +1,8 @@
+# M1 (mock) | temperature=0.2
+
+## N1
+模拟回答：收到 1 条消息，model=mock-1
+
+## B2
+模拟回答：收到 1 条消息，model=mock-1
+
